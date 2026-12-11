@@ -1,0 +1,206 @@
+:root {
+    --giallo: #e6d600;
+    --viola-scuro: #1e1440;
+    --viola-notte: #170c2e;
+    --bianco: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--bianco);
+    background-color: var(--viola-notte);
+}
+
+p {
+    margin: 0 0 16px 0;
+}
+
+a {
+    color: var(--bianco);
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+.hero {
+    background-image: url('bg-1.jpg');
+    background-size: cover;
+}
+
+.logo {
+    width: 150px;
+}
+
+.etichetta {
+    font-size: 14px;
+}
+
+.icona-data {
+    color: var(--giallo);
+    font-size: 40px;
+}
+
+.data {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.ora {
+    font-size: 14px;
+    margin: 0;
+}
+
+.bottone-bordo {
+    color: var(--giallo);
+    border: 2px solid var(--giallo);
+    border-radius: 30px;
+    padding: 12px 30px;
+}
+
+.bottone-bordo:hover {
+    color: var(--viola-scuro);
+    background-color: var(--giallo);
+}
+
+.arcade {
+    width: 60%;
+}
+
+.sezione-scura {
+    background-color: var(--viola-scuro);
+}
+
+.sezione-scura h2 {
+    font-size: 32px;
+}
+
+.icona-arcade {
+    width: 60%;
+}
+
+.sezione-form {
+    background-image: url('bg-2.jpg');
+    background-size: cover;
+}
+
+.card-form {
+    background-color: var(--viola-scuro);
+    border-radius: 15px;
+    padding: 50px 20px 40px 20px;
+    position: relative;
+    top: 100px;
+    z-index: 1;
+}
+
+.card-form h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.cerchio {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--giallo);
+    color: var(--viola-scuro);
+    font-size: 36px;
+}
+
+.campo {
+    width: 100%;
+    color: var(--bianco);
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #a020f0;
+    padding: 5px;
+}
+
+.campo:focus {
+    border-bottom: 1px solid var(--giallo);
+}
+
+.bottone-pieno {
+    width: 100%;
+    color: var(--viola-scuro);
+    background-color: var(--giallo);
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.bottone-pieno:hover {
+    color: var(--viola-scuro);
+    background-color: var(--bianco);
+}
+
+.sezione-aulab {
+    padding-top: 150px;
+    background-color: var(--viola-notte);
+}
+
+.immagine-tonda {
+    width: 70%;
+    border-radius: 50%;
+}
+
+.titolo-giallo {
+    color: var(--giallo);
+}
+
+.sezione-speaker {
+    background-image: url('bg-3.jpg');
+    background-size: cover;
+}
+
+.piccolo {
+    font-size: 14px;
+    margin: 0;
+}
+
+.foto-speaker {
+    width: 60%;
+}
+
+footer {
+    background-color: #222222;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a:hover {
+    color: var(--giallo);
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .arcade {
+        width: 50%;
+        margin-bottom: 30px;
+    }
+
+    .icona-arcade {
+        width: 40%;
+        margin-bottom: 30px;
+    }
+
+    .immagine-tonda {
+        width: 60%;
+        margin-bottom: 30px;
+    }
+}
